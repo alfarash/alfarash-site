@@ -1,22 +1,41 @@
 {
  "search": "moroccan cushion covers",
- "total": 3678,
+ "total": 3659,
  "results": [
   {
-   "id": "222519136445",
-   "title": "Xmas Stock Luxury Wool Turkish Moroccan Colourful Pure Kilim Cushion Cover",
-   "price": "19.00",
-   "seller": "ishopgb",
+   "id": "377702924904",
+   "title": "Kilim Kelim Cushion 40x40cm Approx, Turkish Moroccan Cream Brown Terracotta Vgc",
+   "price": "7.59",
+   "seller": "d.jay_55",
    "sellerFeedback": "100.0",
    "postage": [
-    "0.00"
+    "2.94"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 1,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/222519136445"
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/377702924904",
+   "sold": 0,
+   "available": 1,
+   "specifics": {
+    "Pattern": "Abstract",
+    "Shape": "Square",
+    "Size": "40 x 40 cm",
+    "Material": "100% Wool",
+    "Item Length": "40 cm",
+    "Subject": "kilim",
+    "Colour": "Multicoloured",
+    "Brand": "Unbranded",
+    "Type": "Cushion",
+    "Department": "Women",
+    "Style": "Kilim",
+    "Closure Type": "Zip",
+    "Room": "Living Room, Dining Room",
+    "Item Width": "40 cm",
+    "Personalise": "No"
+   }
   },
   {
    "id": "147102596603",
@@ -62,70 +81,6 @@
    }
   },
   {
-   "id": "960178144443",
-   "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
-   "price": "15.78",
-   "seller": "ay-1312",
-   "sellerFeedback": "99.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 6,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/960178144443"
-  },
-  {
-   "id": "398420171329",
-   "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
-   "price": "11.99",
-   "seller": "barrminder",
-   "sellerFeedback": "99.2",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 10,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/398420171329"
-  },
-  {
-   "id": "153533269736",
-   "title": "Moroccan Cassa Jacquard Cushion Covers ",
-   "price": "8.99",
-   "seller": "cb-home-textiles",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 2,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/153533269736"
-  },
-  {
-   "id": "403874616592",
-   "title": "Ethnic Rug Cushion Cover Woven Kilim Pattern Home Decor Vintage Moroccan 16-24”",
-   "price": "20.99",
-   "seller": "cushionslondon",
-   "sellerFeedback": "99.3",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/403874616592"
-  },
-  {
    "id": "146120106551",
    "title": "45cm x 45cm Hand-woven Kilim Cushion Cover Turkish/ Moroccan Style",
    "price": "9.99",
@@ -168,11 +123,11 @@
    }
   },
   {
-   "id": "358613193644",
+   "id": "398420171329",
    "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
    "price": "11.99",
-   "seller": "fantasticfairing",
-   "sellerFeedback": "99.1",
+   "seller": "barrminder",
+   "sellerFeedback": "99.2",
    "postage": [
     "0.00"
    ],
@@ -181,50 +136,94 @@
    ],
    "photos": 10,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/358613193644"
+   "url": "https://www.ebay.co.uk/itm/398420171329"
   },
   {
-   "id": "178504603695",
-   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 cm",
-   "price": "48.00",
-   "seller": "artisan_collective",
+   "id": "398273514306",
+   "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
+   "price": "11.99",
+   "seller": "uk.shamballa",
+   "sellerFeedback": "99.3",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 10,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/398273514306"
+  },
+  {
+   "id": "222519136445",
+   "title": "Xmas Stock Luxury Wool Turkish Moroccan Colourful Pure Kilim Cushion Cover",
+   "price": "19.00",
+   "seller": "ishopgb",
    "sellerFeedback": "100.0",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/222519136445"
+  },
+  {
+   "id": "960178144443",
+   "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
+   "price": "10.40",
+   "seller": "ay-1312",
+   "sellerFeedback": "99.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 6,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/960178144443"
+  },
+  {
+   "id": "403874616592",
+   "title": "Ethnic Rug Cushion Cover Woven Kilim Pattern Home Decor Vintage Moroccan 16-24”",
+   "price": "20.99",
+   "seller": "cushionslondon",
+   "sellerFeedback": "99.3",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
    ],
    "photos": 5,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/178504603695",
-   "sold": 0,
-   "available": 1,
-   "specifics": {
-    "Shape": "Lumbar",
-    "Size": "60 x 30 cm",
-    "Material": "100% Wool, Natural Wool",
-    "Item Length": "60 cm",
-    "Customised": "No",
-    "Colour": "Multicoloured",
-    "Brand": "Handmade",
-    "Type": "Cushion Cover",
-    "Care Instructions": "Spot Clean Only",
-    "Style": "Moroccan",
-    "Closure Type": "Zip",
-    "Room": "Attic, Bedroom, Caravan, Dining Room, Guestroom, Living Room, Lounge",
-    "Item Width": "30 cm",
-    "Country of Origin": "Morocco",
-    "Personalise": "No"
-   }
+   "url": "https://www.ebay.co.uk/itm/403874616592"
+  },
+  {
+   "id": "298032508542",
+   "title": "Moroccan Kilim Style Pillow Covers 1x Geometric Tribal Red Boho Home Decor UK",
+   "price": "9.98",
+   "seller": "uniqfind",
+   "sellerFeedback": "99.4",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/298032508542"
   },
   {
    "id": "900131654660",
    "title": "Laura Ashley Home  kilim moroccan style large velvet cushion cover",
    "price": "12.93",
    "seller": "we-who-are-not-as-others",
-   "sellerFeedback": "99.7",
+   "sellerFeedback": "99.4",
    "postage": [
     "2.70"
    ],
@@ -254,28 +253,27 @@
    }
   },
   {
-   "id": "227638422676",
-   "title": "Vintage Moroccan Wool Kilim Pillow Cover 37x42cm, Ivory Tribal Cushion",
-   "price": "156.77",
-   "seller": "royalrugcraft",
-   "sellerFeedback": "0.0",
+   "id": "327492457669",
+   "title": "Moroccan Berber Wool Cushion Cover | Handmade in Amazigh Atlas Mountains",
+   "price": "46.56",
+   "seller": "matpat0511",
+   "sellerFeedback": "100.0",
    "postage": [
-    "18.44"
+    "0.00"
    ],
    "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
+    "FIXED_PRICE"
    ],
-   "photos": 7,
+   "photos": 9,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/227638422676"
+   "url": "https://www.ebay.co.uk/itm/327492457669"
   },
   {
-   "id": "398273514306",
+   "id": "358613193644",
    "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
    "price": "11.99",
-   "seller": "uk.shamballa",
-   "sellerFeedback": "99.3",
+   "seller": "fantasticfairing",
+   "sellerFeedback": "99.1",
    "postage": [
     "0.00"
    ],
@@ -284,138 +282,7 @@
    ],
    "photos": 10,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/398273514306"
-  },
-  {
-   "id": "278265512360",
-   "title": "Moroccan Cactus Sabra Silk Handmade Pillows Cushion Cover, Boho, Berber",
-   "price": "32.98",
-   "seller": "bohokasbah",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "2.96"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/278265512360"
-  },
-  {
-   "id": "117185432812",
-   "title": "Turkish Moroccan Kilim Cushion Cover 90x45cm Lumbar Pillow Cover",
-   "price": "49.99",
-   "seller": "spirithomeinteriors",
-   "sellerFeedback": "96.9",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/117185432812"
-  },
-  {
-   "id": "880133478880",
-   "title": "Moroccan Handmade Multicoloured Rug Cushion Cover 20''x20'' / 50x50 CM",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 4,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880133478880"
-  },
-  {
-   "id": "178504603690",
-   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 cm",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/178504603690"
-  },
-  {
-   "id": "298032508542",
-   "title": "Moroccan Kilim Style Pillow Covers 1x Geometric Tribal Red Boho Home Decor UK",
-   "price": "6.21",
-   "seller": "uniqfind",
-   "sellerFeedback": "99.4",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/298032508542"
-  },
-  {
-   "id": "125626649881",
-   "title": "Kilim cushion covers Luxury Wool Decorative Turkish Moroccan, Vinatge Looking",
-   "price": "18.99",
-   "seller": "witcheryhomedecore",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/125626649881"
-  },
-  {
-   "id": "406865181075",
-   "title": "Rug Cushion Cover Oriental Moroccan Kilim Printed Cotton Rusty Red Fabric 16-24”",
-   "price": "20.99",
-   "seller": "cushionslondon",
-   "sellerFeedback": "99.3",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/406865181075"
-  },
-  {
-   "id": "222325197160",
-   "title": "Xmas Stock Luxury Wool Turkish Moroccan Colourful Pure Kilim Cushion Cover",
-   "price": "19.00",
-   "seller": "ishopgb",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/222325197160"
+   "url": "https://www.ebay.co.uk/itm/358613193644"
   },
   {
    "id": "197132665378",
@@ -435,203 +302,6 @@
    "url": "https://www.ebay.co.uk/itm/197132665378"
   },
   {
-   "id": "128031340475",
-   "title": "Kilim cushion Covers Handmade, Traditional Turkish Oriental Cushions Moroccan 22",
-   "price": "24.99",
-   "seller": "witcheryhomedecore",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/128031340475"
-  },
-  {
-   "id": "880175300764",
-   "title": "Kilim Cushion Cover Moroccan Tiles Pattern Rug Ethnic Persian Oriental 16-22”",
-   "price": "20.99",
-   "seller": "cushionslondon",
-   "sellerFeedback": "99.3",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880175300764"
-  },
-  {
-   "id": "196577681394",
-   "title": "Luxury Navy Blue Gold Moroccan Style Handmade Embroidered 10\" Cushion",
-   "price": "9.95",
-   "seller": "cuckoohome",
-   "sellerFeedback": "99.6",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 5,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/196577681394"
-  },
-  {
-   "id": "366111195308",
-   "title": "Red White Moroccan Geometric Sofa Cushion Cover 18x18\" | 45X45cm - Hidden Zip",
-   "price": "4.99",
-   "seller": "myras_home",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 9,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/366111195308"
-  },
-  {
-   "id": "227638398237",
-   "title": "Vintage Moroccan Wool Kilim Pillow Cover 39x53cm, Rust Orange Tribal Cushion",
-   "price": "156.77",
-   "seller": "royalrugcraft",
-   "sellerFeedback": "0.0",
-   "postage": [
-    "18.44"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 11,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/227638398237"
-  },
-  {
-   "id": "152699695108",
-   "title": "4 Pack of Cushion Covers Geometric Linen Feel Moroccan Design 18 inch Square    ",
-   "price": "12.99",
-   "seller": "redrainbow111",
-   "sellerFeedback": "99.9",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/152699695108"
-  },
-  {
-   "id": "178447993793",
-   "title": "Moroccan Handmade Multicoloured Rug Cushion Cover 20''x20'' / 50x50 CM",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/178447993793"
-  },
-  {
-   "id": "940125271914",
-   "title": "Moroccan Cactus Sabra Silk Handmade Pillows Cushion Cover, Boho, Berber",
-   "price": "32.98",
-   "seller": "bohokasbah",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "2.96"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 6,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/940125271914"
-  },
-  {
-   "id": "206635823885",
-   "title": "GORGEOUS TURKISH/MOROCCAN CUSHION COVERS double-sided with zip opening   ",
-   "price": "9.73",
-   "seller": "hiladanali1",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "2.94"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/206635823885"
-  },
-  {
-   "id": "880133731051",
-   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 57x30 CM",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 4,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880133731051"
-  },
-  {
-   "id": "117185421557",
-   "title": "Handmade Kilim Cushion Cover 90x45cm Moroccan Boho Lumbar Pillow",
-   "price": "49.99",
-   "seller": "spirithomeinteriors",
-   "sellerFeedback": "96.9",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 9,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/117185421557"
-  },
-  {
-   "id": "168792429429",
-   "title": "Moroccan Cushion Cover | Red, Orange & Mint Stripe",
-   "price": "42.30",
-   "seller": "winnowhome",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "6.95"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/168792429429"
-  },
-  {
    "id": "145321554605",
    "title": "45cm x 45cm Hand-woven Kilim Cushion Cover Turkish/ Moroccan Style",
    "price": "9.99",
@@ -646,6 +316,70 @@
    "photos": 1,
    "topRated": false,
    "url": "https://www.ebay.co.uk/itm/145321554605"
+  },
+  {
+   "id": "145637572102",
+   "title": "45cm x 45cm Hand-woven Kilim Cushion Cover Turkish/ Moroccan Style",
+   "price": "9.99",
+   "seller": "tranquilsunltd",
+   "sellerFeedback": "98.8",
+   "postage": [
+    "2.48"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/145637572102"
+  },
+  {
+   "id": "117185432812",
+   "title": "Turkish Moroccan Kilim Cushion Cover 90x45cm Lumbar Pillow Cover",
+   "price": "49.99",
+   "seller": "spirithomeinteriors",
+   "sellerFeedback": "96.9",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/117185432812"
+  },
+  {
+   "id": "153533269736",
+   "title": "Moroccan Cassa Jacquard Cushion Covers ",
+   "price": "8.99",
+   "seller": "cb-home-textiles",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 2,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/153533269736"
+  },
+  {
+   "id": "407408456699",
+   "title": "Rug Cushion Cover Oriental Moroccan Kilim Printed Cotton Rusty Red Fabric 16-24”",
+   "price": "27.99",
+   "seller": "cushionslondon",
+   "sellerFeedback": "99.3",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 2,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/407408456699"
   },
   {
    "id": "227564324962",
@@ -665,153 +399,21 @@
    "url": "https://www.ebay.co.uk/itm/227564324962"
   },
   {
-   "id": "820110031430",
-   "title": "Throw Pillow Covers Geometric Kilim Moroccan Cushion Covers Home Decor Set of 4",
-   "price": "24.84",
-   "seller": "vitkaqsrfu",
-   "sellerFeedback": "99.8",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 12,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/820110031430"
-  },
-  {
-   "id": "880167522745",
-   "title": "2 Dunelm Boho Moroccan Style Tufted Shaggy Cushion Covers 43x43cm",
-   "price": "19.36",
-   "seller": "sugareena",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "4.06"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 4,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880167522745"
-  },
-  {
-   "id": "227637089830",
-   "title": "Vintage Moroccan Wool Kilim Pillow Cover 39x50cm Berber Tribal Cushion",
-   "price": "147.54",
+   "id": "227638422676",
+   "title": "Vintage Moroccan Wool Kilim Pillow Cover 37x42cm, Ivory Tribal Cushion",
+   "price": "157.22",
    "seller": "royalrugcraft",
    "sellerFeedback": "0.0",
    "postage": [
-    "18.44"
+    "18.48"
    ],
    "buyingOptions": [
     "FIXED_PRICE",
     "BEST_OFFER"
    ],
-   "photos": 11,
+   "photos": 7,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/227637089830"
-  },
-  {
-   "id": "880133726479",
-   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 CM",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 4,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880133726479"
-  },
-  {
-   "id": "178230988899",
-   "title": "Moroccan Handmade Multicoloured Rug Cushion Cover 19''x19'' / 47x47 CM",
-   "price": "48.00",
-   "seller": "artisan_collective",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/178230988899"
-  },
-  {
-   "id": "237177181887",
-   "title": "Embroidered Cushion Covers 50x50 Set of 2 Grey White Moroccan Scatter Cotton",
-   "price": "18.68",
-   "seller": "yourdirectwarehouse",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/237177181887"
-  },
-  {
-   "id": "264804182765",
-   "title": "Moroccan Cushion Covers 40 x 40cm 2 Designs Multicoloured or Pink Free Fast PP ",
-   "price": "12.50",
-   "seller": "moroccanbazaaroutletstore",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 2,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/264804182765"
-  },
-  {
-   "id": "407408456699",
-   "title": "Rug Cushion Cover Oriental Moroccan Kilim Printed Cotton Rusty Red Fabric 16-24”",
-   "price": "20.99",
-   "seller": "cushionslondon",
-   "sellerFeedback": "99.3",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 2,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/407408456699"
-  },
-  {
-   "id": "206659908815",
-   "title": "Vintage Moroccan Boujaad Cushion Cover SALE || 60 x 40 cm || Berber Wool Pillow",
-   "price": "47.50",
-   "seller": "moroccanlight1",
-   "sellerFeedback": "95.7",
-   "postage": [
-    "3.38"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE",
-    "BEST_OFFER"
-   ],
-   "photos": 6,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/206659908815"
+   "url": "https://www.ebay.co.uk/itm/227638422676"
   },
   {
    "id": "256967522524",
@@ -830,13 +432,62 @@
    "url": "https://www.ebay.co.uk/itm/256967522524"
   },
   {
-   "id": "227638406678",
-   "title": "Vintage Moroccan Wool Pillow Cover 54x61cm, Burgundy Geometric Berber Cushion",
-   "price": "156.77",
+   "id": "278265512360",
+   "title": "Moroccan Cactus Sabra Silk Handmade Pillows Cushion Cover, Boho, Berber",
+   "price": "32.98",
+   "seller": "bohokasbah",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.96"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/278265512360"
+  },
+  {
+   "id": "222325197160",
+   "title": "Xmas Stock Luxury Wool Turkish Moroccan Colourful Pure Kilim Cushion Cover",
+   "price": "19.00",
+   "seller": "ishopgb",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/222325197160"
+  },
+  {
+   "id": "128031340475",
+   "title": "Kilim cushion Covers Handmade, Traditional Turkish Oriental Cushions Moroccan 22",
+   "price": "21.99",
+   "seller": "witcheryhomedecore",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/128031340475"
+  },
+  {
+   "id": "227637089830",
+   "title": "Vintage Moroccan Wool Kilim Pillow Cover 39x50cm Berber Tribal Cushion",
+   "price": "147.98",
    "seller": "royalrugcraft",
    "sellerFeedback": "0.0",
    "postage": [
-    "18.44"
+    "18.48"
    ],
    "buyingOptions": [
     "FIXED_PRICE",
@@ -844,46 +495,80 @@
    ],
    "photos": 11,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/227638406678"
+   "url": "https://www.ebay.co.uk/itm/227637089830"
   },
   {
-   "id": "278332353091",
-   "title": "Moroccan Style Boho Square Cushion Covers Set of 2 22x22 Inches for Home Decor",
-   "price": "27.74",
-   "seller": "vonvon1968",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "5.15"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/278332353091"
-  },
-  {
-   "id": "274037105373",
-   "title": "Moroccan Patchwork Chenille Cushion. 17x17\" Square. Terracotta Orange Green.",
-   "price": "24.99",
-   "seller": "linenloftuk",
-   "sellerFeedback": "99.8",
+   "id": "152699695108",
+   "title": "4 Pack of Cushion Covers Geometric Linen Feel Moroccan Design 18 inch Square    ",
+   "price": "12.99",
+   "seller": "redrainbow111",
+   "sellerFeedback": "99.9",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 2,
+   "photos": 1,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/274037105373"
+   "url": "https://www.ebay.co.uk/itm/152699695108"
   },
   {
-   "id": "236197863248",
-   "title": "Moroccan Kilim Style Pillow Covers Set of 4 Geometric Tribal Red Boho Home Decor",
-   "price": "20.59",
-   "seller": "dearmerco",
-   "sellerFeedback": "98.7",
+   "id": "158357072882",
+   "title": "Moroccan Berber Azilal cushion cover approx 60cm x 40cm",
+   "price": "31.90",
+   "seller": "7299m",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.94"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/158357072882"
+  },
+  {
+   "id": "900113159139",
+   "title": "3x Moroccan/Tunisian Satin Decorative Cushions Puff Throw Pillows",
+   "price": "29.90",
+   "seller": "ewns0101",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "5.15"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 3,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/900113159139"
+  },
+  {
+   "id": "206635823885",
+   "title": "GORGEOUS TURKISH/MOROCCAN CUSHION COVERS double-sided with zip opening   ",
+   "price": "9.73",
+   "seller": "hiladanali1",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.94"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/206635823885"
+  },
+  {
+   "id": "117185421557",
+   "title": "Handmade Kilim Cushion Cover 90x45cm Moroccan Boho Lumbar Pillow",
+   "price": "49.99",
+   "seller": "spirithomeinteriors",
+   "sellerFeedback": "96.9",
    "postage": [
     "0.00"
    ],
@@ -892,11 +577,143 @@
    ],
    "photos": 9,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/236197863248"
+   "url": "https://www.ebay.co.uk/itm/117185421557"
   },
   {
-   "id": "880133718973",
-   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 CM",
+   "id": "178504603690",
+   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 cm",
+   "price": "48.00",
+   "seller": "artisan_collective",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/178504603690"
+  },
+  {
+   "id": "940125271914",
+   "title": "Moroccan Cactus Sabra Silk Handmade Pillows Cushion Cover, Boho, Berber",
+   "price": "32.98",
+   "seller": "bohokasbah",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.96"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 6,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/940125271914"
+  },
+  {
+   "id": "178504603695",
+   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 60x30 cm",
+   "price": "48.00",
+   "seller": "artisan_collective",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/178504603695"
+  },
+  {
+   "id": "227638398237",
+   "title": "Vintage Moroccan Wool Kilim Pillow Cover 39x53cm, Rust Orange Tribal Cushion",
+   "price": "157.22",
+   "seller": "royalrugcraft",
+   "sellerFeedback": "0.0",
+   "postage": [
+    "18.48"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 11,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/227638398237"
+  },
+  {
+   "id": "366111195308",
+   "title": "Red White Moroccan Geometric Sofa Cushion Cover 18x18\" | 45X45cm - Hidden Zip",
+   "price": "4.99",
+   "seller": "myras_home",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 9,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/366111195308"
+  },
+  {
+   "id": "880175300764",
+   "title": "Kilim Cushion Cover Moroccan Tiles Pattern Rug Ethnic Persian Oriental 16-22”",
+   "price": "33.99",
+   "seller": "cushionslondon",
+   "sellerFeedback": "99.3",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/880175300764"
+  },
+  {
+   "id": "327492463378",
+   "title": "Moroccan Berber Wool Cushion Cover | Handmade in Amazigh Atlas Mountains",
+   "price": "46.56",
+   "seller": "matpat0511",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 9,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/327492463378"
+  },
+  {
+   "id": "327492461991",
+   "title": "Moroccan Berber Wool Cushion Cover | Handmade in Amazigh Atlas Mountains",
+   "price": "46.56",
+   "seller": "matpat0511",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 10,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/327492461991"
+  },
+  {
+   "id": "880133731051",
+   "title": "Moroccan Rug Cushion Cover, Handmade Multicoloured Lumbar Pillow 57x30 CM",
    "price": "48.00",
    "seller": "artisan_collective",
    "sellerFeedback": "100.0",
@@ -909,7 +726,185 @@
    ],
    "photos": 4,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/880133718973"
+   "url": "https://www.ebay.co.uk/itm/880133731051"
+  },
+  {
+   "id": "178447993793",
+   "title": "Moroccan Handmade Multicoloured Rug Cushion Cover 20''x20'' / 50x50 CM",
+   "price": "48.00",
+   "seller": "artisan_collective",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/178447993793"
+  },
+  {
+   "id": "327492449689",
+   "title": "Moroccan Berber Wool Cushion Cover | Handmade in Amazigh Atlas Mountains",
+   "price": "46.56",
+   "seller": "matpat0511",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 11,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/327492449689"
+  },
+  {
+   "id": "366410267137",
+   "title": "Kilim Pillow Cover turkish southwestern bohemien moroccan boho kilim rug cover",
+   "price": "14.53",
+   "seller": "ilmecovers",
+   "sellerFeedback": "99.1",
+   "postage": [
+    "12.66"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 10,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/366410267137"
+  },
+  {
+   "id": "264804182765",
+   "title": "Moroccan Cushion Covers 40 x 40cm 2 Designs Multicoloured or Pink Free Fast PP ",
+   "price": "12.50",
+   "seller": "moroccanbazaaroutletstore",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 2,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/264804182765"
+  },
+  {
+   "id": "125626649881",
+   "title": "Kilim cushion covers Luxury Wool Decorative Turkish Moroccan, Vinatge Looking",
+   "price": "18.99",
+   "seller": "witcheryhomedecore",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/125626649881"
+  },
+  {
+   "id": "257442259434",
+   "title": "2 x Cushion Covers 40cm x 40cm (Turkish / Moroccan style)",
+   "price": "5.45",
+   "seller": "no_emotion",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.94"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/257442259434"
+  },
+  {
+   "id": "196577681394",
+   "title": "Luxury Navy Blue Gold Moroccan Style Handmade Embroidered 10\" Cushion",
+   "price": "9.95",
+   "seller": "cuckoohome",
+   "sellerFeedback": "99.6",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 5,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/196577681394"
+  },
+  {
+   "id": "116902959626",
+   "title": "Arabic Majlis Sofa Set Covers, Handmade Moroccan Cushion Cover Set - Unstuffed",
+   "price": "99.99",
+   "seller": "spirithomeinteriors",
+   "sellerFeedback": "96.9",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 9,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/116902959626"
+  },
+  {
+   "id": "318499507129",
+   "title": "Throw Pillow Covers Geometric Kilim Moroccan Home Decor Set of 4 Oriental Ika...",
+   "price": "11.43",
+   "seller": "ihq-ltd",
+   "sellerFeedback": "98.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 7,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/318499507129"
+  },
+  {
+   "id": "145321853717",
+   "title": "45cm x 45cm Hand-woven Kilim Cushion Cover Turkish/ Moroccan Style",
+   "price": "9.99",
+   "seller": "tranquilsunltd",
+   "sellerFeedback": "98.8",
+   "postage": [
+    "2.48"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/145321853717"
+  },
+  {
+   "id": "145637567038",
+   "title": "45cm x 45cm Hand-woven Kilim Cushion Cover Turkish/ Moroccan Style",
+   "price": "9.99",
+   "seller": "tranquilsunltd",
+   "sellerFeedback": "98.8",
+   "postage": [
+    "2.48"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/145637567038"
   }
  ]
 }
