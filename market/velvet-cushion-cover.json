@@ -1,75 +1,11 @@
 {
  "search": "velvet cushion cover",
- "total": 29667,
+ "total": 29461,
  "results": [
-  {
-   "id": "800964811931",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
-   "price": "4.39",
-   "seller": "periotre-94",
-   "sellerFeedback": "99.2",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 24,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/800964811931"
-  },
-  {
-   "id": "147706837836",
-   "title": "Set Of 4 Crushed Velvet Cushion Covers 18x18\" OR Cushions Inner Sofa Pillows UK",
-   "price": "12.99",
-   "seller": "imperialhomewarestyle",
-   "sellerFeedback": "99.5",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 24,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/147706837836"
-  },
-  {
-   "id": "318263324440",
-   "title": "Cushion Covers Velvet or Filled Cushions Pack of 4 Decorative Sofa Throw 18 x 18",
-   "price": "8.99",
-   "seller": "sk-homeware",
-   "sellerFeedback": "99.5",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 22,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/318263324440"
-  },
-  {
-   "id": "313073938244",
-   "title": "New Crushed Velvet Round Cushion Filled Small & Large Stitched with Diamond ",
-   "price": "14.24",
-   "seller": "householdfurnishing",
-   "sellerFeedback": "99.8",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 6,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/313073938244"
-  },
   {
    "id": "366906778771",
    "title": "4 Piece Geometric Velvet Square Cushion Cover Red Black Silver Glitter 40x40cm",
-   "price": "5.45",
+   "price": "4.38",
    "seller": "lilrwbyanesa",
    "sellerFeedback": "0.0",
    "postage": [
@@ -103,6 +39,108 @@
    }
   },
   {
+   "id": "147706837836",
+   "title": "Set Of 4 Crushed Velvet Cushion Covers 18x18\" OR Cushions Inner Sofa Pillows UK",
+   "price": "8.99",
+   "seller": "imperialhomewarestyle",
+   "sellerFeedback": "99.5",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 24,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/147706837836"
+  },
+  {
+   "id": "313073938244",
+   "title": "New Crushed Velvet Round Cushion Filled Small & Large Stitched with Diamond ",
+   "price": "14.24",
+   "seller": "householdfurnishing",
+   "sellerFeedback": "99.8",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 6,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/313073938244"
+  },
+  {
+   "id": "188303881659",
+   "title": "Velvet Cushions Filled or Cushion Covers Pack 4, 2, 1  Bed Sofa Decor Pillows",
+   "price": "18.99",
+   "seller": "bournlondon",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/188303881659"
+  },
+  {
+   "id": "800964811931",
+   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
+   "price": "5.07",
+   "seller": "periotre-94",
+   "sellerFeedback": "99.2",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 24,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/800964811931"
+  },
+  {
+   "id": "227683706478",
+   "title": "MADIZZ Green Textured Polyester Square Cushion Cover 40x40cm Zip",
+   "price": "5.98",
+   "seller": "neil6048",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "2.94"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/227683706478",
+   "sold": 0,
+   "available": 1,
+   "specifics": {
+    "Pattern": "Zig Zag",
+    "Shape": "Square",
+    "Size": "40 x 40 cm",
+    "Material": "Velvet",
+    "MPN": "EU6017-1616in",
+    "Item Length": "40 cm",
+    "Subject": "Solid",
+    "Colour": "Green",
+    "Brand": "MADIZZ",
+    "Type": "Cushion Cover",
+    "Department": "Men, Women",
+    "Care Instructions": "Machine Wash",
+    "Theme": "Textured",
+    "Style": "Contemporary",
+    "Features": "Textured",
+    "Closure Type": "Zip",
+    "Room": "Living Room, Bedroom",
+    "Item Width": "40 cm"
+   }
+  },
+  {
    "id": "377770890706",
    "title": "4 Pack Light Grey Velvet Cushion Covers 45x45cm Hidden Zip Covers Only",
    "price": "19.99",
@@ -130,6 +168,38 @@
    }
   },
   {
+   "id": "187156155562",
+   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
+   "price": "5.35",
+   "seller": "h.dress",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 16,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/187156155562"
+  },
+  {
+   "id": "397119988611",
+   "title": "Velvet Cushion Cover With Brush Fringe Pillowcase Home, Hotel  Made in the Uk.",
+   "price": "29.99",
+   "seller": "velveton",
+   "sellerFeedback": "99.9",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 13,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/397119988611"
+  },
+  {
    "id": "318675300580",
    "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
    "price": "5.07",
@@ -146,138 +216,10 @@
    "url": "https://www.ebay.co.uk/itm/318675300580"
   },
   {
-   "id": "187156155562",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
-   "price": "5.44",
-   "seller": "h.dress",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 16,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/187156155562"
-  },
-  {
-   "id": "394550080249",
-   "title": "Plush Velvet Cushion Cover Decorative Pillowcase Home, Hotel Handmade Made in Uk",
-   "price": "11.99",
-   "seller": "velveton",
-   "sellerFeedback": "99.9",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/394550080249"
-  },
-  {
-   "id": "267812521910",
-   "title": "Pack of 4 Velvet Cushion Covers Sofa Throw Decorative 18 x 18\" Square Cushion",
-   "price": "10.99",
-   "seller": "supremebedding",
-   "sellerFeedback": "99.5",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/267812521910"
-  },
-  {
-   "id": "175758837595",
-   "title": "Velvet Cushions Filled or Cushion Covers Pack 4, 2, 1  Bed Sofa Decor Pillows",
-   "price": "12.99",
-   "seller": "bournlondon",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 14,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/175758837595"
-  },
-  {
-   "id": "840074624624",
-   "title": "UK 16\" 18\" 20\" 22\" 24\" Velvet Checked Cushion Cover Pillow Case Home Sofa Decor",
-   "price": "7.59",
-   "seller": "h.dress",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 19,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/840074624624"
-  },
-  {
-   "id": "357112621067",
-   "title": "UK Rectangle Velvet Soft Plain Cushion Cover Throw Pillow Case Sofa Decor 12x20\"",
-   "price": "6.23",
-   "seller": "xsystore",
-   "sellerFeedback": "99.4",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/357112621067"
-  },
-  {
-   "id": "407406138179",
-   "title": "Soft Velvet Cushion Covers Square Sofa Bed Throw Pillow Cases Home Decor",
-   "price": "7.99",
-   "seller": "fikiltd",
-   "sellerFeedback": "100.0",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 1,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/407406138179"
-  },
-  {
-   "id": "227360486379",
-   "title": "NEW Velvet Soft Cushion Cover Sofa Pillow Case Home Decor 16 18 20 22 24 26 28\"",
-   "price": "9.47",
-   "seller": "jazjoz",
-   "sellerFeedback": "99.9",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 18,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/227360486379"
-  },
-  {
-   "id": "285839088839",
-   "title": "Velvet Cushion Covers Soft Plain 12\"x20\" Luxury Sofa Bed Rectangle D?cor Pillows",
-   "price": "3.99",
-   "seller": "oxfordinternationalonline",
+   "id": "398369117154",
+   "title": "Cushion Cover Velvet Solid Tartan Pillow Case 16\" 18\" 20\" Sofa Pillows Cover NEW",
+   "price": "5.59",
+   "seller": "deals-nest01",
    "sellerFeedback": "99.6",
    "postage": [
     "0.00"
@@ -285,62 +227,14 @@
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 10,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/285839088839"
-  },
-  {
-   "id": "358886528597",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
-   "price": "5.07",
-   "seller": "hkxj-40",
-   "sellerFeedback": "99.5",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 18,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/358886528597"
-  },
-  {
-   "id": "204124739127",
-   "title": "Crushed Velvet Cushion Covers Sofa Throw Pillowcases Cover 16\" 18\" 20\" 22\" 24\"",
-   "price": "3.94",
-   "seller": "4kdeals",
-   "sellerFeedback": "99.1",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
    "photos": 8,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/204124739127"
-  },
-  {
-   "id": "396759071918",
-   "title": "UK Velvet Plush Cushion Cover Pillow Cases Sofa Decor 12\"16\" 18\" 20\" 24\" 26\" 28\"",
-   "price": "6.04",
-   "seller": "new-981",
-   "sellerFeedback": "99.7",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 15,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/396759071918"
+   "url": "https://www.ebay.co.uk/itm/398369117154"
   },
   {
    "id": "126313934259",
    "title": "Pack of 4 Cushion Covers 18x18\" Velvet Filled Cushions Square Sofa Pillows Cases",
-   "price": "3.99",
+   "price": "8.99",
    "seller": "ah-homeware2015",
    "sellerFeedback": "99.6",
    "postage": [
@@ -354,11 +248,59 @@
    "url": "https://www.ebay.co.uk/itm/126313934259"
   },
   {
-   "id": "267820643129",
-   "title": "Extra Filled Large Cushion With Covers Pack of 2 4 6 Sofa Bed Square Pillows 18\"",
+   "id": "840074624624",
+   "title": "UK 16\" 18\" 20\" 22\" 24\" Velvet Checked Cushion Cover Pillow Case Home Sofa Decor",
+   "price": "6.82",
+   "seller": "h.dress",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 19,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/840074624624"
+  },
+  {
+   "id": "318263324440",
+   "title": "Cushion Covers Velvet or Filled Cushions Pack of 4 Decorative Sofa Throw 18 x 18",
    "price": "8.99",
-   "seller": "ah-homeware",
-   "sellerFeedback": "99.4",
+   "seller": "sk-homeware",
+   "sellerFeedback": "99.5",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 22,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/318263324440"
+  },
+  {
+   "id": "317194779547",
+   "title": "SET OF 2,4 LARGE LUXURY CRUSHED VELVET CUSHION COVER DECORATIVESOFA PILLOW CASES",
+   "price": "13.99",
+   "seller": "sk-homeware",
+   "sellerFeedback": "99.5",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 9,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/317194779547"
+  },
+  {
+   "id": "127952981812",
+   "title": "Cushion Covers 18x18\" Pack of 4 Filled Cushions Square Velvet Sofa Pillows Cases",
+   "price": "22.99",
+   "seller": "ah-homeware2015",
+   "sellerFeedback": "99.6",
    "postage": [
     "0.00"
    ],
@@ -367,12 +309,12 @@
    ],
    "photos": 13,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/267820643129"
+   "url": "https://www.ebay.co.uk/itm/127952981812"
   },
   {
    "id": "397461336857",
    "title": "UK Velvet Piped Edge Cushion Cover Pillow Case Home Decor 16\" 18\" 20\"24\" 26\" 28\"",
-   "price": "6.48",
+   "price": "6.98",
    "seller": "new-981",
    "sellerFeedback": "99.7",
    "postage": [
@@ -386,11 +328,11 @@
    "url": "https://www.ebay.co.uk/itm/397461336857"
   },
   {
-   "id": "186989592294",
-   "title": "UK 16\" 18\" 20\" 22\" 24\" Velvet Checked Cushion Cover Pillow Case Home Sofa Decor",
-   "price": "5.79",
-   "seller": "h.dress",
-   "sellerFeedback": "99.7",
+   "id": "227360486379",
+   "title": "NEW Velvet Soft Cushion Cover Sofa Pillow Case Home Decor 16 18 20 22 24 26 28\"",
+   "price": "5.88",
+   "seller": "jazjoz",
+   "sellerFeedback": "99.9",
    "postage": [
     "0.00"
    ],
@@ -399,23 +341,23 @@
    ],
    "photos": 18,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/186989592294"
+   "url": "https://www.ebay.co.uk/itm/227360486379"
   },
   {
-   "id": "860043740008",
-   "title": "Velvet Cushion Covers 1-4 Pack OR Filled Cushions Large Decorative Bed Pillows",
-   "price": "4.49",
-   "seller": "beddingtextiles",
-   "sellerFeedback": "99.5",
+   "id": "204124739127",
+   "title": "Crushed Velvet Cushion Covers Sofa Throw Pillowcases Cover 16\" 18\" 20\" 22\" 24\"",
+   "price": "5.94",
+   "seller": "4kdeals",
+   "sellerFeedback": "99.1",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 15,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/860043740008"
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/204124739127"
   },
   {
    "id": "389757313301",
@@ -436,7 +378,7 @@
   {
    "id": "128162654898",
    "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
-   "price": "4.55",
+   "price": "4.99",
    "seller": "just4latest",
    "sellerFeedback": "99.4",
    "postage": [
@@ -450,36 +392,84 @@
    "url": "https://www.ebay.co.uk/itm/128162654898"
   },
   {
-   "id": "317194779547",
-   "title": "SET OF 2,4 LARGE LUXURY CRUSHED VELVET CUSHION COVER DECORATIVESOFA PILLOW CASES",
-   "price": "13.99",
-   "seller": "sk-homeware",
-   "sellerFeedback": "99.5",
+   "id": "267820643129",
+   "title": "Extra Filled Large Cushion With Covers Pack of 2 4 6 Sofa Bed Square Pillows 18\"",
+   "price": "8.99",
+   "seller": "ah-homeware",
+   "sellerFeedback": "99.4",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 9,
+   "photos": 13,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/317194779547"
+   "url": "https://www.ebay.co.uk/itm/267820643129"
   },
   {
-   "id": "377772550893",
-   "title": "Velvet Cushion Cover Soft Pillow Cover 45x45 cm Pillow Case for Living Room",
-   "price": "6.08",
-   "seller": "the_found_collective",
-   "sellerFeedback": "98.9",
+   "id": "117393567897",
+   "title": "Soft Velvet Cushion Covers 4 Pack OR Large Filled Cushions Decorative BedPillows",
+   "price": "4.99",
+   "seller": "moonlightbedding",
+   "sellerFeedback": "99.7",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 6,
+   "photos": 11,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/117393567897"
+  },
+  {
+   "id": "396759071918",
+   "title": "UK Velvet Plush Cushion Cover Pillow Cases Sofa Decor 12\"16\" 18\" 20\" 24\" 26\" 28\"",
+   "price": "7.63",
+   "seller": "new-981",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 15,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/377772550893"
+   "url": "https://www.ebay.co.uk/itm/396759071918"
+  },
+  {
+   "id": "404403382154",
+   "title": "18\" 20\" Pom Poms Velvet Plain Cushion Cover Pillow Case Throw Sofa Home Decor",
+   "price": "7.99",
+   "seller": "isasmi5",
+   "sellerFeedback": "99.1",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 10,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/404403382154"
+  },
+  {
+   "id": "175758837595",
+   "title": "Velvet Cushions Filled or Cushion Covers Pack 4, 2, 1  Bed Sofa Decor Pillows",
+   "price": "12.99",
+   "seller": "bournlondon",
+   "sellerFeedback": "99.7",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 14,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/175758837595"
   },
   {
    "id": "127878641527",
@@ -498,20 +488,37 @@
    "url": "https://www.ebay.co.uk/itm/127878641527"
   },
   {
-   "id": "406794123970",
-   "title": "Diamond Velvet Cushions Filled or Cushion Covers Bed Sofa Decor Pillows 18 x 18",
-   "price": "16.99",
-   "seller": "diva_fashion",
-   "sellerFeedback": "99.4",
+   "id": "860043740008",
+   "title": "Velvet Cushion Covers 1-4 Pack OR Filled Cushions Large Decorative Bed Pillows",
+   "price": "7.99",
+   "seller": "beddingtextiles",
+   "sellerFeedback": "99.5",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 8,
+   "photos": 15,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/860043740008"
+  },
+  {
+   "id": "267883168636",
+   "title": "Genuine Sheepskin Cushion Cover 45x45cm Ivory White Luxury Soft Wool Fur Pillow",
+   "price": "25.00",
+   "seller": "courageaboveall",
+   "sellerFeedback": "99.6",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "photos": 7,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/406794123970"
+   "url": "https://www.ebay.co.uk/itm/267883168636"
   },
   {
    "id": "404768379551",
@@ -530,10 +537,26 @@
    "url": "https://www.ebay.co.uk/itm/404768379551"
   },
   {
-   "id": "366359964042",
-   "title": "4 Jumbo Cord Scatter Cushions set of 4 plush Cord cushions with cushion pads UK",
-   "price": "20.99",
-   "seller": "theyorkshirebeddingcompanyltd",
+   "id": "286714837460",
+   "title": "2x Plain Velvet Cushion Covers Shiny Pipe Edges Decorative Sofa Throw 2 Sizes",
+   "price": "6.95",
+   "seller": "gm-bedding",
+   "sellerFeedback": "99.5",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 11,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/286714837460"
+  },
+  {
+   "id": "406568508371",
+   "title": "Crushed Velvet Cushion Decorative Sofas Pillows Cover or Large Plain All Sizes",
+   "price": "11.95",
+   "seller": "ai470996",
    "sellerFeedback": "99.6",
    "postage": [
     "0.00"
@@ -542,13 +565,29 @@
     "FIXED_PRICE"
    ],
    "photos": 14,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/366359964042"
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/406568508371"
   },
   {
-   "id": "820021606279",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 \"",
-   "price": "4.69",
+   "id": "394550080249",
+   "title": "Plush Velvet Cushion Cover Decorative Pillowcase Home, Hotel Handmade Made in Uk",
+   "price": "12.99",
+   "seller": "velveton",
+   "sellerFeedback": "99.9",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 5,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/394550080249"
+  },
+  {
+   "id": "358881666424",
+   "title": "Cushion Cover 16\" 18\" 20\" 22\" 24\" Velvet Checked Pillow Case Home Sofa Decor UK",
+   "price": "5.86",
    "seller": "hkxj-40",
    "sellerFeedback": "99.5",
    "postage": [
@@ -559,13 +598,45 @@
    ],
    "photos": 18,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/820021606279"
+   "url": "https://www.ebay.co.uk/itm/358881666424"
   },
   {
-   "id": "267598575739",
-   "title": "Cushion Covers or Filled Cushions 18 x 18 Pack of 4 Decorative Sofa Throw Decor",
-   "price": "7.37",
-   "seller": "ah-homeware",
+   "id": "405513559339",
+   "title": "Velvet Cushion Covers Meridian Piped Large Cushions Cover 18\" x 18\" - 24\" x 24\"",
+   "price": "9.69",
+   "seller": "isasmi5",
+   "sellerFeedback": "99.1",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 10,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/405513559339"
+  },
+  {
+   "id": "366870048524",
+   "title": "Set of 2 Filled Large Cushion Covers Velvet 22 x 22\" Big (55 x 55 cm) 17 Colours",
+   "price": "12.99",
+   "seller": "myras_home",
+   "sellerFeedback": "99.6",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 4,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/366870048524"
+  },
+  {
+   "id": "357112621067",
+   "title": "UK Rectangle Velvet Soft Plain Cushion Cover Throw Pillow Case Sofa Decor 12x20\"",
+   "price": "6.23",
+   "seller": "xsystore",
    "sellerFeedback": "99.4",
    "postage": [
     "0.00"
@@ -573,15 +644,15 @@
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 14,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/267598575739"
+   "photos": 8,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/357112621067"
   },
   {
-   "id": "117393567897",
-   "title": "Soft Velvet Cushion Covers 4 Pack OR Large Filled Cushions Decorative BedPillows",
-   "price": "7.99",
-   "seller": "moonlightbedding",
+   "id": "186989592294",
+   "title": "UK 16\" 18\" 20\" 22\" 24\" Velvet Checked Cushion Cover Pillow Case Home Sofa Decor",
+   "price": "5.29",
+   "seller": "h.dress",
    "sellerFeedback": "99.7",
    "postage": [
     "0.00"
@@ -589,57 +660,9 @@
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 11,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/117393567897"
-  },
-  {
-   "id": "366087316500",
-   "title": "Cushion Covers Velvet Extra Soft Plush 16 X 16\" Inch 40 x 40 cm - 17 Colours",
-   "price": "0.99",
-   "seller": "myras_home",
-   "sellerFeedback": "99.6",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/366087316500"
-  },
-  {
-   "id": "366087325723",
-   "title": "Large Big Cushion Covers Velvet Extra Soft 22 x 22 in (55 x 55 cm) - 17 Colours",
-   "price": "4.99",
-   "seller": "myras_home",
-   "sellerFeedback": "99.6",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 5,
-   "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/366087325723"
-  },
-  {
-   "id": "318675300561",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"UK",
-   "price": "5.83",
-   "seller": "a6h_24",
-   "sellerFeedback": "99.4",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 17,
+   "photos": 18,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/318675300561"
+   "url": "https://www.ebay.co.uk/itm/186989592294"
   },
   {
    "id": "312694238003",
@@ -658,10 +681,10 @@
    "url": "https://www.ebay.co.uk/itm/312694238003"
   },
   {
-   "id": "127986602517",
-   "title": "Pack of 4 Cushion Covers 18x18\" Velvet Cushions Cover Square Sofa Pillows Cases",
-   "price": "11.99",
-   "seller": "ah-homeware2015",
+   "id": "285839088839",
+   "title": "Velvet Cushion Covers Soft Plain 12\"x20\" Luxury Sofa Bed Rectangle D?cor Pillows",
+   "price": "3.99",
+   "seller": "oxfordinternationalonline",
    "sellerFeedback": "99.6",
    "postage": [
     "0.00"
@@ -671,13 +694,13 @@
    ],
    "photos": 10,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/127986602517"
+   "url": "https://www.ebay.co.uk/itm/285839088839"
   },
   {
-   "id": "365599555648",
-   "title": "Pack of 4 Stripe Velvet Cushion Covers Decorative 18 x 18 Square Cushions Throw",
-   "price": "12.99",
-   "seller": "theyorkshirebeddingcompanyltd",
+   "id": "366087316500",
+   "title": "Cushion Covers Velvet Extra Soft Plush 16 X 16\" Inch 40 x 40 cm - 17 Colours",
+   "price": "3.99",
+   "seller": "myras_home",
    "sellerFeedback": "99.6",
    "postage": [
     "0.00"
@@ -685,15 +708,15 @@
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 23,
+   "photos": 5,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/365599555648"
+   "url": "https://www.ebay.co.uk/itm/366087316500"
   },
   {
-   "id": "398369117154",
-   "title": "Cushion Cover Velvet Solid Tartan Pillow Case 16\" 18\" 20\" Sofa Pillows Cover NEW",
-   "price": "4.73",
-   "seller": "deals-nest01",
+   "id": "257709598510",
+   "title": "Pack of 4 Stripe Velvet Cushion Covers Decorative 18 x 18 Square Cushions Throw",
+   "price": "11.99",
+   "seller": "freemanbedding113",
    "sellerFeedback": "99.6",
    "postage": [
     "0.00"
@@ -701,16 +724,16 @@
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 8,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/398369117154"
+   "photos": 11,
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/257709598510"
   },
   {
-   "id": "860235324052",
-   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 \"",
-   "price": "5.07",
-   "seller": "nexvolta",
-   "sellerFeedback": "100.0",
+   "id": "358886528597",
+   "title": "Plush Velvet Cushion Cover Sofa Pillow Case Soft Cushion Cover 16 18 20 22 24\"",
+   "price": "6.79",
+   "seller": "hkxj-40",
+   "sellerFeedback": "99.5",
    "postage": [
     "0.00"
    ],
@@ -719,14 +742,14 @@
    ],
    "photos": 18,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/860235324052"
+   "url": "https://www.ebay.co.uk/itm/358886528597"
   },
   {
-   "id": "237237317606",
-   "title": "Pom Pom Velvet Cushion Covers Pillow Cases Soft Cushion Cover Sofa Home Decor UK",
-   "price": "4.59",
-   "seller": "mcexpress",
-   "sellerFeedback": "99.5",
+   "id": "389931623291",
+   "title": "Pack of 2 Plush Velvet Cushion Cover Sofa Soft Pillow Case 16 18 20 22 24\" UK",
+   "price": "10.43",
+   "seller": "langymplaus",
+   "sellerFeedback": "98.4",
    "postage": [
     "0.00"
    ],
@@ -735,30 +758,30 @@
    ],
    "photos": 10,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/237237317606"
+   "url": "https://www.ebay.co.uk/itm/389931623291"
   },
   {
-   "id": "127046221517",
-   "title": "Cushion Covers 18x18\" Pack of 4 Velvet Filled Cushions Square Sofa Pillows Cases",
-   "price": "8.99",
-   "seller": "ah-homeware2015",
-   "sellerFeedback": "99.6",
+   "id": "267598575739",
+   "title": "Cushion Covers or Filled Cushions 18 x 18 Pack of 4 Decorative Sofa Throw Decor",
+   "price": "7.37",
+   "seller": "ah-homeware",
+   "sellerFeedback": "99.4",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 15,
+   "photos": 14,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/127046221517"
+   "url": "https://www.ebay.co.uk/itm/267598575739"
   },
   {
-   "id": "297471211411",
-   "title": "Velvet Pom pom cushion cover 43cm X 43cm",
-   "price": "3.99",
-   "seller": "livingluxury",
-   "sellerFeedback": "100.0",
+   "id": "305545403702",
+   "title": "Crushed Velvet Cushion Covers Velvet Sofa Pillow Cases Cover 16 18 20 22 24 inch",
+   "price": "4.93",
+   "seller": "panellector",
+   "sellerFeedback": "99.7",
    "postage": [
     "0.00"
    ],
@@ -766,30 +789,30 @@
     "FIXED_PRICE"
    ],
    "photos": 7,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/297471211411"
+   "topRated": true,
+   "url": "https://www.ebay.co.uk/itm/305545403702"
   },
   {
-   "id": "187610182390",
-   "title": "12\" 14\" 16\" 18\" 20\" 22\" 24\" 26\" 28\" Velvet Cushion Cover Pillow Case Home Decor",
-   "price": "6.39",
-   "seller": "h.dress",
-   "sellerFeedback": "99.7",
+   "id": "377772550893",
+   "title": "Velvet Cushion Cover Soft Pillow Cover 45x45 cm Pillow Case for Living Room",
+   "price": "6.08",
+   "seller": "the_found_collective",
+   "sellerFeedback": "98.9",
    "postage": [
     "0.00"
    ],
    "buyingOptions": [
     "FIXED_PRICE"
    ],
-   "photos": 24,
+   "photos": 6,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/187610182390"
+   "url": "https://www.ebay.co.uk/itm/377772550893"
   },
   {
-   "id": "178318722460",
-   "title": "Velvet Cushion Cover & Filled Cushions 18\" x 18\" Square Pillow Cover 1,2,4 Pack",
-   "price": "7.99",
-   "seller": "bournlondon",
+   "id": "116081484155",
+   "title": "Pack 2, 4 Cushion Covers 18x18\" Velvet Filled Cushions Square Sofa Pillows Cases",
+   "price": "8.99",
+   "seller": "moonlightbedding",
    "sellerFeedback": "99.7",
    "postage": [
     "0.00"
@@ -799,13 +822,29 @@
    ],
    "photos": 15,
    "topRated": true,
-   "url": "https://www.ebay.co.uk/itm/178318722460"
+   "url": "https://www.ebay.co.uk/itm/116081484155"
   },
   {
-   "id": "168796497478",
-   "title": "2pcs Soft Velvet Throw Pillows Sofa Cushion",
-   "price": "19.99",
-   "seller": "kokoma",
+   "id": "407406138179",
+   "title": "Soft Velvet Cushion Covers Square Sofa Bed Throw Pillow Cases Home Decor",
+   "price": "5.99",
+   "seller": "fikiltd",
+   "sellerFeedback": "100.0",
+   "postage": [
+    "0.00"
+   ],
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "photos": 1,
+   "topRated": false,
+   "url": "https://www.ebay.co.uk/itm/407406138179"
+  },
+  {
+   "id": "223505748020",
+   "title": "Hi-Quality Handmade Elite Chenille Reversible Bed Cushion Cover Sofa PillowCase",
+   "price": "9.19",
+   "seller": "stylish_interiors",
    "sellerFeedback": "99.5",
    "postage": [
     "0.00"
@@ -815,23 +854,7 @@
    ],
    "photos": 12,
    "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/168796497478"
-  },
-  {
-   "id": "286714837460",
-   "title": "2x Plain Velvet Cushion Covers Shiny Pipe Edges Decorative Sofa Throw 2 Sizes",
-   "price": "6.95",
-   "seller": "gm-bedding",
-   "sellerFeedback": "99.5",
-   "postage": [
-    "0.00"
-   ],
-   "buyingOptions": [
-    "FIXED_PRICE"
-   ],
-   "photos": 11,
-   "topRated": false,
-   "url": "https://www.ebay.co.uk/itm/286714837460"
+   "url": "https://www.ebay.co.uk/itm/223505748020"
   }
  ]
 }
